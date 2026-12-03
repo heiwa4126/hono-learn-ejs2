@@ -11,6 +11,6 @@ console.log("Detected playwright-core versions:", [...versions]);
 for (const version of versions) {
 	console.log(`\nInstalling Chromium for playwright@${version}...`);
 	execSync(`pnpm dlx playwright@${version} install chromium`, {
-		stdio: "inherit",
+		stdio: "inherit"
 	});
 }

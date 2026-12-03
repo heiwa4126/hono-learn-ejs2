@@ -35,15 +35,15 @@ export default defineConfig({
 		baseURL: "http://localhost:3000",
 
 		/* Collect trace when retrying the failed test. See https://playwright.dev/docs/trace-viewer */
-		trace: "on-first-retry",
+		trace: "on-first-retry"
 	},
 
 	/* Configure projects for major browsers */
 	projects: [
 		{
 			name: "chromium",
-			use: { ...devices["Desktop Chrome"] },
-		},
+			use: { ...devices["Desktop Chrome"] }
+		}
 
 		// {
 		//   name: 'firefox',
@@ -80,6 +80,6 @@ export default defineConfig({
 	webServer: {
 		command: "pnpm run dev",
 		url: "http://localhost:3000",
-		reuseExistingServer: !process.env.CI,
-	},
+		reuseExistingServer: !process.env.CI
+	}
 });
